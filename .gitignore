@@ -1,0 +1,39 @@
+# Compiled Java files
+*.class
+
+# Package Files
+*.jar
+*.war
+*.ear
+
+# Java build directories
+/bin/
+/target/
+/build/
+
+# IDE specific files
+.idea/
+*.iml
+.vscode/
+.settings/
+.project
+.classpath
+
+# OS specific files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Backup files
+*.backup.txt
+*.bak
+*.swp
+*.swo
+*~
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.temp
